@@ -1,0 +1,11 @@
+{
+  "hf_repo": "imnawab/surfaceguard-weights",
+  "weight_prefix": "SurfaceGuard_05-",
+  "models": ["effnet_b4_unet", "segformer_b2"],
+  "weights": [1, 2],
+  "thr": [0.15, 0.1, 0.25, 0.2],
+  "comp": [30, 60, 60, 60],
+  "img_min": [0, 0, 0, 0],
+  "start_index": 1,
+  "scratch_stages": 4
+}
